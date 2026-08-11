@@ -6,14 +6,14 @@ O projeto utiliza o padrão **Page Object Model (POM)** para organizar os elemen
 
 ## 🛠️ Tecnologias utilizadas
 
-- Java 26
-- Playwright Java
-- TestNG
-- Maven
-- Eclipse IDE
-- Git / GitHub
-- Page Object Model (POM)
-- Extent Reports
+* Java 26
+* Playwright Java
+* TestNG
+* Maven
+* Eclipse IDE
+* Git / GitHub
+* Page Object Model (POM)
+* Extent Reports
 
 ## 📁 Estrutura do projeto
 
@@ -34,25 +34,27 @@ PlaywrightJavaProject/
 │       │   ├── tests/
 │       │   │   ├── FirstTest.java
 │       │   │   ├── LoginTest.java
-│       │   │   └── SuitTest.java
+│       │   │   └── LoginTest2.java
 │       │   └── utils/
 │       │       ├── ExtentManager.java
 │       │       └── ScreenshotUtil.java
 │       └── resources/
 ├── test-output/
+├── .gitignore
 ├── pom.xml
 └── testng.xml
 ```
 
 ### Organização
 
-- **base/** — configuração e inicialização dos testes.
-- **pages/** — Page Objects da aplicação e seus locators/ações.
-- **tests/** — cenários automatizados e validações.
-- **utils/** — classes auxiliares para relatórios e screenshots.
-- **test-output/** — relatórios, screenshots e evidências geradas durante a execução.
-- **pom.xml** — gerenciamento das dependências e configuração Maven.
-- **testng.xml** — configuração da suíte de testes TestNG.
+* **base/** — configuração e inicialização dos testes.
+* **pages/** — Page Objects da aplicação e seus locators/ações.
+* **tests/** — cenários automatizados e validações.
+* **utils/** — classes auxiliares para relatórios e screenshots.
+* **test-output/** — relatórios, screenshots e evidências geradas durante a execução.
+* **.gitignore** — define arquivos e diretórios que não devem ser versionados pelo Git.
+* **pom.xml** — gerenciamento das dependências e configuração Maven.
+* **testng.xml** — configuração da suíte de testes TestNG.
 
 # 🚀 Pré-requisitos
 
@@ -263,6 +265,22 @@ Para limpar e executar novamente:
 mvn clean test
 ```
 
+# 🔐 Controle de arquivos com Git
+
+O projeto possui um arquivo **`.gitignore`** configurado para evitar que arquivos temporários, arquivos gerados durante a execução dos testes e outros conteúdos desnecessários sejam enviados para o repositório Git.
+
+Entre os arquivos e diretórios que podem ser ignorados estão:
+
+```text
+target/
+test-output/
+.classpath
+.project
+.settings/
+```
+
+O `.gitignore` ajuda a manter o repositório organizado e evita o versionamento de arquivos específicos do ambiente local ou gerados automaticamente pelas ferramentas utilizadas no projeto.
+
 # 🔄 Fluxo rápido
 
 Após clonar o projeto:
@@ -283,14 +301,15 @@ test-output/ExtentReport.html
 
 # 📌 Boas práticas
 
-- Manter os locators dentro das classes Page Object.
-- Evitar seletores frágeis quando houver alternativas mais estáveis.
-- Utilizar asserções do Playwright para validações de elementos da interface.
-- Manter os testes independentes sempre que possível.
-- Utilizar screenshots como evidência de falhas.
-- Não versionar arquivos temporários ou resultados de execução desnecessários.
-- Não armazenar credenciais diretamente no código-fonte.
-- Executar `mvn clean test` antes de realizar o commit das alterações.
+* Manter os locators dentro das classes Page Object.
+* Evitar seletores frágeis quando houver alternativas mais estáveis.
+* Utilizar asserções do Playwright para validações de elementos da interface.
+* Manter os testes independentes sempre que possível.
+* Utilizar screenshots como evidência de falhas.
+* Não versionar arquivos temporários ou resultados de execução desnecessários.
+* Utilizar o `.gitignore` para evitar arquivos gerados ou específicos do ambiente local.
+* Não armazenar credenciais diretamente no código-fonte.
+* Executar `mvn clean test` antes de realizar o commit das alterações.
 
 # 👨‍💻 Autor
 
@@ -298,14 +317,14 @@ test-output/ExtentReport.html
 
 Projeto desenvolvido para estudos e demonstração de conhecimentos em:
 
-- Automação de testes Web
-- Playwright
-- Java
-- TestNG
-- Maven
-- Page Object Model
-- Testes funcionais e de regressão
-- Evidências e relatórios de execução
+* Automação de testes Web
+* Playwright
+* Java
+* TestNG
+* Maven
+* Page Object Model
+* Testes funcionais e de regressão
+* Evidências e relatórios de execução
 
 # 📄 Licença
 
