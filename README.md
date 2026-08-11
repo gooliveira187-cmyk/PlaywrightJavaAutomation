@@ -34,7 +34,7 @@ PlaywrightJavaProject/
 │       │   ├── tests/
 │       │   │   ├── FirstTest.java
 │       │   │   ├── LoginTest.java
-│       │   │   └── LoginTest2.java
+│       │   │   └── SuitTest.java
 │       │   └── utils/
 │       │       ├── ExtentManager.java
 │       │       └── ScreenshotUtil.java
